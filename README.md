@@ -1,6 +1,6 @@
 # Hi, I'm Raimi Yisa (Ola)
 
-### AI Product Manager who ships · Technical Lead of [Araflo](https://www.araflo.com)
+### AI Product Manager / Technical Lead who Ships · [Araflo Software Platform](https://www.araflo.com)
 
 I turn real business problems into live AI products, from customer discovery, prioritization and pricing through prototyping, evaluation and production release.
 
