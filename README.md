@@ -24,12 +24,12 @@ I started on oilfield sites, commissioning instruments and keeping processes in 
 |---|---|
 | Payments | Stripe Connect Express onboarding, virtual terminal, subscriptions, invoices, signature-verified webhooks with database-enforced idempotency |
 | Booking and intake | One-link client booking with consent, server-checked pricing, deposits, calendar export and reminders |
-| AI and ML | Ara on Claude; payment anomaly scoring that trains per merchant once there's enough history; retention scoring and cash-flow forecasting |
+| AI and ML | Ara Agent; payment anomaly scoring that trains per merchant once there's enough history; retention scoring and cash-flow forecasting |
 | Araflo Meet | Web and Android video for sessions, inside the booking flow |
 | Trust and security | OAuth sign-in, protected sessions, email verification, optional two-step sign-in, tenant isolation and audit records |
 | Release discipline | 490+ automated tests, owner approval for every production release, migration review and a rollback plan each time |
 
-Built with Python, FastAPI, PostgreSQL, Stripe, the Claude API, Claude Code, Codex and pytest.
+Built with Python, FastAPI, PostgreSQL, Stripe, Ara Agent, the Claude API, VS Code, Claude Code, Codex and pytest.
 
 ---
 
@@ -39,7 +39,7 @@ I start with the operator's real day: what they do, where it hurts, what they'd 
 
 Work gets prioritized on customer pain, risk and what it's worth. Prototypes and tester feedback decide whether something gets refined, pushed back or dropped.
 
-I use Claude Code and Codex to find out quickly whether an idea is feasible. Checking what they produce is my job, not theirs.
+I use AI Agent Assistant to find out quickly whether an idea is feasible. Checking what they produce is my job, not theirs.
 
 Before anything launches it has tests, human review, privacy controls and a way back.
 
@@ -60,7 +60,7 @@ And I keep three statements apart: "the tests pass", "it's deployed" and "the cu
 
 ## My path
 
-Oilfield electrical/electronics, instrument configuration and automation → Scrum Product Owner, Business Analyst, Gen AI/ML, Program Specialist (government) and TheSkillGarage → Araflo
+Oilfield electrical/electronics, instrument configuration and automation → Scrum Product Owner, Business Analyst, Gen AI/ML, Program Specialist (government) and TheSkillGarage's Araflo Validation → Araflo
 
 | Stage | Where | What I did |
 |---|---|---|
@@ -86,7 +86,7 @@ Build and delivery: `FastAPI` `PostgreSQL` `REST APIs` `pytest` `Git/GitHub` `Do
 - Associate degrees in Electrical and Electronics Engineering, and in Physical Science
 - Certified Scrum Product Owner (CSPO), Scrum Alliance
 - Generative AI and Machine Learning Professional Program, Prepzee Learning (2026)
-- Industrial Network Architecture Engineer, Rockwell Automation (2020)
+- Industrial Network Architecture Engineer, Rockwell Automation
 
 ---
 
