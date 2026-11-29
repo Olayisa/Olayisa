@@ -1,4 +1,4 @@
-# Hi, I'm Raimi Yisa (Ola)
+# Hi, I'm Yisa R. O. (Ola)
 
 ### AI Product Manager / Technical Lead who Ships · [Araflo Software Platform](https://www.araflo.com)
 
